@@ -1,0 +1,350 @@
+@import "./base.css";
+:root {
+  --paper: #fff5dc;
+  --ink: #192947;
+  --radius: 22px;
+  background: #061732;
+  color: var(--paper);
+  font:
+    17px "Nunito Sans Variable",
+    sans-serif;
+  --gold: #ffd58a;
+}
+body {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  padding: 0 6vw;
+}
+.sky,
+#stars {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+.sky {
+  background:
+    linear-gradient(0deg, #06142cef, transparent 31%),
+    linear-gradient(90deg, #05142a8a, transparent 60%),
+    url(/lake.png) center 53% / cover;
+}
+#stars i {
+  position: absolute;
+  border-radius: 100%;
+  background: #ffdf88;
+  box-shadow: 0 0 10px 2px #ffb243;
+  animation: float 5s ease infinite alternate;
+}
+@keyframes float {
+  to {
+    opacity: 0.15;
+    transform: translate(12px, -27px);
+  }
+}
+header,
+header strong,
+#head,
+footer,
+.card,
+#cards,
+.route {
+  display: flex;
+  align-items: center;
+}
+header,
+footer {
+  justify-content: space-between;
+}
+header {
+  padding: 30px 0;
+}
+strong,
+h1,
+h2,
+h3 {
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 500;
+}
+header strong {
+  gap: 10px;
+  font-size: 28px;
+  letter-spacing: -1.3px;
+  color: var(--paper);
+  text-shadow: 0 1px 8px #08152a;
+}
+button {
+  font-weight: 700;
+}
+#wallet {
+  background: #0a2043ab;
+  border: 1px solid #ffe0aa9c;
+  border-radius: 42px;
+  color: #ffe6b5;
+  padding: 12px 22px;
+  backdrop-filter: blur(10px);
+}
+main {
+  padding: 6vh 0 9vh;
+  max-width: 470px;
+  text-shadow: 1px 2px 12px #091733;
+}
+main small {
+  letter-spacing: 0.16em;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--gold);
+}
+h1 {
+  font-size: clamp(82px, 8.4vw, 138px);
+  line-height: 0.9;
+  letter-spacing: -0.065em;
+  margin: 26px 0;
+}
+em {
+  font-weight: 400;
+  color: var(--gold);
+}
+main p {
+  max-width: 355px;
+  line-height: 1.5;
+  font-size: 19px;
+  margin: 0 0 24px;
+}
+.gold {
+  border-radius: 34px;
+  background: var(--gold);
+  padding: 15px 23px;
+  color: #312218;
+  box-shadow: 0 4px 14px #0c163036;
+}
+.gold:hover {
+  background: #ffe8ac;
+}
+#rules {
+  margin-left: 12px;
+  border-bottom: 1px dotted #ffe5ae;
+  padding: 4px 0;
+  font-size: 15px;
+}
+#shelf {
+  margin-top: auto;
+  width: min(830px, 100%);
+  padding: 14px 22px 18px;
+  border-radius: 22px;
+  border: 1px solid #ffeac44f;
+  background: #071937bc;
+  backdrop-filter: blur(18px);
+}
+#head strong {
+  font-size: 23px;
+}
+#head button {
+  font-size: 14px;
+  color: var(--gold);
+}
+#head #reload {
+  font-size: 22px;
+  margin-left: 7px;
+}
+#archive {
+  margin-left: auto;
+}
+#cards {
+  gap: 12px;
+  margin-top: 10px;
+}
+.card {
+  gap: 13px;
+  padding: 12px;
+  background: #ffefcf12;
+  border-radius: 12px;
+  width: 100%;
+  text-align: left;
+  min-width: 0;
+}
+.card:hover {
+  background: #ffefcf26;
+}
+.card b {
+  font-size: 13px;
+  color: var(--gold);
+  letter-spacing: 0.06em;
+}
+.card span {
+  display: block;
+  min-width: 0;
+}
+.card i {
+  font-style: normal;
+  line-height: 1.5;
+  display: block;
+  font-size: 16px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.stamp {
+  width: 49px;
+  height: 56px;
+  flex: none;
+  object-fit: cover;
+  object-position: 70% 55%;
+  border: 3px dotted #fff0c2;
+  transform: rotate(-5deg);
+}
+footer {
+  padding: 16px 0;
+  font-size: 13px;
+  color: #eee1cc;
+}
+dialog {
+  width: min(94vw, 580px);
+  background: var(--paper);
+  box-shadow: 0 16px 100px #08102488;
+}
+dialog::backdrop {
+  background: #02112e70;
+  backdrop-filter: blur(4px);
+}
+dialog h2 {
+  font-size: 32px;
+  letter-spacing: -1.3px;
+}
+dialog p {
+  line-height: 1.45;
+}
+dialog .gold {
+  background: #eb874c;
+  box-shadow: none;
+}
+dialog .card {
+  border-bottom: 1px dashed #ab9480;
+}
+dialog .card b,
+dialog a {
+  color: #a24622;
+}
+dialog small {
+  font-size: 13px;
+  color: #735e4b;
+}
+.route {
+  justify-content: space-around;
+  gap: 8px;
+  font-weight: bold;
+  background: #efdfbb;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 14px 0;
+  text-transform: capitalize;
+}
+.line {
+  font:
+    20px/1.4 Fraunces,
+    serif;
+  border-bottom: 1px dashed #cab598;
+  padding-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+.line small {
+  display: block;
+  font-family: "Nunito Sans Variable", sans-serif;
+  margin-top: 8px;
+}
+dialog textarea {
+  border-radius: 10px;
+  min-height: 100px;
+}
+dialog button {
+  margin: 4px 0;
+}
+#letter button:not(.gold) {
+  font-size: 15px;
+}
+#notice {
+  bottom: 40px;
+}
+@media (max-width: 760px) {
+  body {
+    padding: 0 5vw;
+  }
+  header {
+    padding: 18px 0;
+  }
+  header strong {
+    font-size: 20px;
+    gap: 4px;
+  }
+  header svg {
+    width: 24px;
+  }
+  #wallet {
+    font-size: 13px;
+    padding: 10px 13px;
+  }
+  main {
+    padding: 30px 0 275px;
+  }
+  main small {
+    font-size: 10px;
+  }
+  h1 {
+    font-size: 72px;
+    margin: 18px 0;
+  }
+  main p {
+    font-size: 16px;
+    max-width: 290px;
+    margin-bottom: 16px;
+  }
+  .gold {
+    padding: 12px 15px;
+    font-size: 15px;
+  }
+  .sky {
+    background:
+      linear-gradient(
+        #071834 13%,
+        #071834eb 29%,
+        #07183488 40%,
+        transparent 49%,
+        transparent 63%,
+        #071834 83%
+      ),
+      url(/lake.png) 78% 60% / auto 610px no-repeat;
+  }
+  #cards {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+  #shelf {
+    padding: 12px;
+  }
+  #head strong {
+    font-size: 19px;
+  }
+  #head button {
+    font-size: 13px;
+  }
+  .stamp {
+    height: 44px;
+    width: 38px;
+  }
+  .card {
+    padding: 8px;
+  }
+  footer {
+    font-size: 11px;
+  }
+  dialog {
+    padding: 22px;
+  }
+  .route {
+    font-size: 14px;
+  }
+}

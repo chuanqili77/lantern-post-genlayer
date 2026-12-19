@@ -1,0 +1,87 @@
+{
+  "mode": "Isolated Chromium build, in-memory SDK accounts",
+  "chain": 61999,
+  "receipts": [
+    {
+      "hash": "0x63e858e8bc4f0fa453b771bfd8456a8fdff891f42ade61a42bb403237e473cf1",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "signer": "0xbac37b28081ACD58CF21D9336f5a01f4CDa6e8A7",
+      "target": "0x0f8B9e850e97f1fEA7883Fa2b011bcEf19931354",
+      "state": {
+        "id": 3,
+        "path": [
+          "fox",
+          "heron"
+        ],
+        "lines": [
+          {
+            "writer": "0xbac37b28081ACD58CF21D9336f5a01f4CDa6e8A7",
+            "line": "Fox gently passed the lantern to Heron across the moonlit pier."
+          }
+        ],
+        "status": "OPEN"
+      }
+    },
+    {
+      "hash": "0xb2605491e4bd154e16f67b5e93929e11fde8e3796239501f3d882e8bba6b531f",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "signer": "0x52123f60F4c585822DD268D4c059c9699010e7E3",
+      "target": "0x0f8B9e850e97f1fEA7883Fa2b011bcEf19931354",
+      "state": {
+        "id": 3,
+        "path": [
+          "fox",
+          "heron",
+          "rabbit"
+        ],
+        "lines": [
+          {
+            "writer": "0xbac37b28081ACD58CF21D9336f5a01f4CDa6e8A7",
+            "line": "Fox gently passed the lantern to Heron across the moonlit pier."
+          },
+          {
+            "writer": "0x52123f60F4c585822DD268D4c059c9699010e7E3",
+            "line": "Heron handed the lantern to Rabbit beside the little ferry."
+          }
+        ],
+        "status": "OPEN"
+      }
+    },
+    {
+      "hash": "0x3f2de3e399f10ff9c7213e1213322b898996dc084b8a15081260626d3384dc4a",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "signer": "0x3e86080F3611c4d4Bd304A5263dd5B6C360d2433",
+      "target": "0x0f8B9e850e97f1fEA7883Fa2b011bcEf19931354",
+      "state": {
+        "id": 3,
+        "path": [
+          "fox",
+          "heron",
+          "rabbit",
+          "fox"
+        ],
+        "lines": [
+          {
+            "writer": "0xbac37b28081ACD58CF21D9336f5a01f4CDa6e8A7",
+            "line": "Fox gently passed the lantern to Heron across the moonlit pier."
+          },
+          {
+            "writer": "0x52123f60F4c585822DD268D4c059c9699010e7E3",
+            "line": "Heron handed the lantern to Rabbit beside the little ferry."
+          },
+          {
+            "writer": "0x3e86080F3611c4d4Bd304A5263dd5B6C360d2433",
+            "line": "Rabbit carried the lantern up the hill and gave it back to Fox."
+          }
+        ],
+        "status": "SEALED"
+      }
+    }
+  ]
+}

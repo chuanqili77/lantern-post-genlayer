@@ -1,0 +1,9 @@
+
+> lantern-post-genlayer@1.0.0 test
+> python -m unittest discover -s tests
+
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.006s
+
+OK

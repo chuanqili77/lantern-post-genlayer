@@ -1,0 +1,8 @@
+{"hash":"0x99c82dfad0584518ab5d2c555eeff179a4b57ff9ab4c8dc5f12b38ec7d08aa86","method":"deploy","args":[]}
+{"hash":"0xf1555a6d178eea0bfa7db3c23dbe2e3bffd1c1660639859fd639550f208ee57c","method":"send","args":[0,0,"At the end of the pier, Fox handed the lantern to Rabbit."]}
+{"hash":"0xe825a98272f2cf6e0d6a2c4d10e7bbfe1734633214272a384767eddf6023f593","method":"send","args":[1,1,"Rabbit passed the lantern to Heron under the moon."]}
+{"hash":"0xfe38ca127b57b00fec00bc9efb288d05d2b8d655c30db3827abfe46dc8a2e7d6","method":"send","args":[1,1,"Fox gave the lantern to Heron beside the reeds."]}
+{"hash":"0x529b4408440d2cf2b890f1637233891cbac3ba80cef9190878eb8015b0cbb939","method":"send","args":[1,1,"Beneath a sky full of stars, Rabbit passed the lantern to Heron."]}
+{"hash":"0x7389c485f5fa08032f9c6d69952a1eadb15558b21f16034f5c871e026638ddd5","method":"send","args":[1,2,"Heron returned the lantern to Fox as the first boat arrived."]}
+{"hash":"0x848cb7e41e00d121627fe4026a5868e5d551219828c454db5cc8d362aea34d46","method":"send","args":[1,3,"Fox gave the lantern to Rabbit again."]}
+{"hash":"0xa7df662936d9bd7da96014f3134bb75edb35699810dddb8465679f62edbbaa17","method":"send","args":[0,0,"As the lake fell silent, Fox offered the lantern to Heron and Heron took it."]}
